@@ -1,0 +1,367 @@
+
+/* =========================================
+   1. CONFIGURACIÓN GENERAL
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --color-primary: #D90087;
+    --color-black: #111111;
+    --color-dark: #202020;
+    --color-gray: #777777;
+    --color-light: #F5F5F5;
+    --color-white: #FFFFFF;
+
+    --font-main: 'Manrope', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-black);
+    background-color: var(--color-white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+
+/* =========================================
+   2. CABECERA Y NAVEGACIÓN
+========================================= */
+
+header {
+    width: 100%;
+    background-color: var(--color-white);
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 145px;
+    height: auto;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-dark);
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =========================================
+   3. BOTONES
+========================================= */
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 28px;
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-black);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   4. PRESENTACIÓN PRINCIPAL
+========================================= */
+
+.hero {
+    min-height: 550px;
+    padding: 100px 50px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: var(--color-light);
+}
+
+.hero-content {
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    max-width: 750px;
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: var(--color-gray);
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   5. SERVICIOS
+========================================= */
+
+.services {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 100px 50px;
+}
+
+.section-header {
+    margin-bottom: 45px;
+}
+
+.section-header h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: var(--color-gray);
+    font-size: 16px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 45px;
+    background-color: var(--color-light);
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: var(--color-gray);
+    font-size: 15px;
+}
+
+
+/* =========================================
+   6. EMPRESA
+========================================= */
+
+.about {
+    padding: 100px 50px;
+    text-align: center;
+    background-color: var(--color-light);
+}
+
+.about h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--color-gray);
+    font-size: 16px;
+}
+
+
+/* =========================================
+   7. CONTACTO
+========================================= */
+
+.contact {
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: var(--color-gray);
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   8. FOOTER
+========================================= */
+
+.footer {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    padding: 65px 50px 20px;
+}
+
+.footer-content {
+    max-width: 1300px;
+    margin: 0 auto 50px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+}
+
+.footer-brand h2 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.footer-brand h2 span {
+    color: var(--color-primary);
+}
+
+.footer-brand p,
+.footer-contact p {
+    color: #AAAAAA;
+    font-size: 14px;
+}
+
+.footer h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: #AAAAAA;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-primary);
+}
+
+.footer-bottom {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid #444444;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #888888;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   9. RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 80px 25px;
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .services {
+        padding: 70px 25px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .contact {
+        padding: 70px 25px;
+    }
+
+    .footer {
+        padding: 50px 25px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
